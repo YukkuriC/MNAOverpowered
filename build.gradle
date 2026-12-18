@@ -1,5 +1,11 @@
 buildscript {
     repositories {
+        mavenLocal()
+        maven {
+            name = 'my proxy'
+            url = 'http://localhost:3721/'
+            allowInsecureProtocol = true
+        }
         maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
         mavenCentral()
     }
@@ -75,6 +81,12 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 repositories {
     flatDir {
         dir 'libs'
+    }
+    mavenLocal()
+    maven {
+        name = 'my proxy'
+        url = 'http://localhost:3721/'
+        allowInsecureProtocol = true
     }
     maven {
         url "https://cursemaven.com"
