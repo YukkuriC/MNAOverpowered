@@ -84,8 +84,9 @@ _note 2: features which are controlled by `mnaoverpowered-mixin.ini` rather than
 - `△` Unofficial fixes for some known issues
     - `Pylon: Mana` burns all constructs' mana with distance more than 16
     - lodestar filter with hollow inside loses its contents ([#1176](https://github.com/Mithion/Mana-And-Artifice/issues/1176))
-    - potential crash & wrong tier for items ([#1182](https://github.com/Mithion/Mana-And-Artifice/issues/1182))
+    - ~~potential crash & wrong tier for items ([#1182](https://github.com/Mithion/Mana-And-Artifice/issues/1182))~~ confirmed being fixed in v4.0
     - occasional startup crash caused by concurrent registry ([#1213](https://github.com/Mithion/Mana-And-Artifice/issues/1213))
+    - v4.0.0: conflicts with Apothic Attributes casued by early accessing entity attributes during construction ([#1271](https://github.com/Mithion/Mana-And-Artifice/issues/1271))
 
 ---
 

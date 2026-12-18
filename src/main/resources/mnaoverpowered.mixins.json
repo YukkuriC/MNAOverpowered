@@ -1,54 +1,54 @@
 {
-  "required": false,
-  "minVersion": "0.8",
-  "package": "io.yukkuric.mnaop.mixin",
-  "compatibilityLevel": "JAVA_8",
-  "refmap": "mnaoverpowered.refmap.json",
-  "plugin": "io.yukkuric.mnaop.mixin_interface.MNAOPMixinPlugin",
-  "mixins": [
-    "MixinCastingResource",
-    "MixinConstructMilkCow",
-    "MixinLodestarMenu",
-    "MixinRuneForge",
-    "MixinWellspringNode",
-    "MixinWellspringSystem",
-    "computercraft.AccessorInventoryMethods",
-    "fixes.FixItemFilterWithHollow",
-    "fixes.FixManaPylon",
-    "fixes.FixSpellAdjusterRegisterLock",
-    "fixes.FixTieredRecipeSorter",
-    "magichem.AccessorConstructProvideMateria",
-    "magichem.AccessorPrimeAggregator",
-    "magichem.MixinFasterLabyrinthNavigator$Centrifuge",
-    "magichem.MixinFasterLabyrinthNavigator$Distillery",
-    "magichem.MixinInstantConstructShlorper",
-    "magichem.MixinInstantConstructShlorper$MateriaSort",
-    "magichem.MixinOrreryLimitBreak",
-    "magichem.MixinPowerCircle",
-    "magichem.MixinPrimeAggregator",
-    "magichem.MixinPrimeAggregator$AccessorAggregator",
-    "magichem.ae2.MixinGeneralShlorpReceiver",
-    "magichem.ae2.MixinJEIPlugin",
-    "magichem.ae2.MixinNavigatorTarget",
-    "magichem.ext.MixinCircleFabrication",
-    "magichem.ext.MixinClearRecipe",
-    "magichem.ext.MixinFixSepDevice",
-    "magichem.ext.MixinLastUserExtended",
-    "magichem.ext.MixinLastUserExtended$Menu_Style1",
-    "magichem.ext.MixinLastUserExtended$Menu_Style2",
-    "magichem.ext.MixinNexusLastUser",
-    "magichem.waste_pollution.MixinActuatorPollution",
-    "magichem.waste_pollution.MixinManualPollution"
-  ],
-  "client": [
-    "AccessorLodestarNode",
-    "MixinLodestarGUI",
-    "magichem.MixinPowerCircle$Screen"
-  ],
-  "injectors": {
-    "defaultRequire": 1
-  },
-  "overwrites": {
-    "requireAnnotations": true
-  }
+    "required": false,
+    "minVersion": "0.8",
+    "package": "io.yukkuric.mnaop.mixin",
+    "compatibilityLevel": "JAVA_8",
+    "refmap": "mnaoverpowered.refmap.json",
+    "plugin": "io.yukkuric.mnaop.mixin_interface.MNAOPMixinPlugin",
+    "mixins": [
+        "MixinCastingResource",
+        "MixinConstructMilkCow",
+        "MixinLodestarMenu",
+        "MixinRuneForge",
+        "MixinWellspringNode",
+        "MixinWellspringSystem",
+        "computercraft.AccessorInventoryMethods",
+        "fixes.FixEnderBoots",
+        "fixes.FixItemFilterWithHollow",
+        "fixes.FixManaPylon",
+        "fixes.FixSpellAdjusterRegisterLock",
+        "magichem.AccessorConstructProvideMateria",
+        "magichem.AccessorPrimeAggregator",
+        "magichem.MixinFasterLabyrinthNavigator$Centrifuge",
+        "magichem.MixinFasterLabyrinthNavigator$Distillery",
+        "magichem.MixinInstantConstructShlorper",
+        "magichem.MixinInstantConstructShlorper$MateriaSort",
+        "magichem.MixinOrreryLimitBreak",
+        "magichem.MixinPowerCircle",
+        "magichem.MixinPrimeAggregator",
+        "magichem.MixinPrimeAggregator$AccessorAggregator",
+        "magichem.ae2.MixinGeneralShlorpReceiver",
+        "magichem.ae2.MixinJEIPlugin",
+        "magichem.ae2.MixinNavigatorTarget",
+        "magichem.ext.MixinCircleFabrication",
+        "magichem.ext.MixinClearRecipe",
+        "magichem.ext.MixinFixSepDevice",
+        "magichem.ext.MixinLastUserExtended",
+        "magichem.ext.MixinLastUserExtended$Menu_Style1",
+        "magichem.ext.MixinLastUserExtended$Menu_Style2",
+        "magichem.ext.MixinNexusLastUser",
+        "magichem.waste_pollution.MixinActuatorPollution",
+        "magichem.waste_pollution.MixinManualPollution"
+    ],
+    "client": [
+        "AccessorLodestarNode",
+        "MixinLodestarGUI",
+        "magichem.MixinPowerCircle$Screen"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    },
+    "overwrites": {
+        "requireAnnotations": true
+    }
 }
